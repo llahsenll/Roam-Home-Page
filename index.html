@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roam Trips – Getting to & Around Tokyo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #fff4f5;
+    }
+
+    .section {
+      background-color: #fff4f5;
+      padding: 90px 52px 90px 52px;
+    }
+
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #b8003b;
+      line-height: 1.5;
+    }
+
+    .heading {
+      font-size: 42px;
+      font-weight: 700;
+      color: #4b2130;
+      letter-spacing: -0.04em;
+      line-height: 1.12;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1.2px solid rgba(218, 156, 175, 0.2);
+      border-radius: 30px;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .icon-wrapper {
+      width: 64px;
+      height: 64px;
+      background: rgba(255, 115, 133, 0.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .icon-wrapper svg {
+      color: #b8003b;
+    }
+
+    .card-content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex: 1;
+    }
+
+    .card-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: #4b2130;
+      letter-spacing: -0.03em;
+      line-height: 1.35;
+    }
+
+    .card-body {
+      font-size: 17px;
+      font-weight: 400;
+      color: #7f4c5d;
+      line-height: 1.65;
+    }
+
+    .card-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: auto;
+      text-decoration: none;
+    }
+
+    .card-link-label {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: #b8003b;
+      line-height: 1.5;
+    }
+
+    .card-link svg {
+      color: #b8003b;
+    }
+
+    @media (max-width: 900px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .heading {
+        font-size: 32px;
+      }
+
+      .section {
+        padding: 60px 24px;
+      }
+    }
+
+    @media (min-width: 901px) and (max-width: 1100px) {
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Arrival Essentials</p>
+        <h2 class="heading">Getting to &amp; Around</h2>
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- Getting There -->
+        <div class="card">
+          <div class="icon-wrapper">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M21 3L3 10.53v.98l6.84 2.65L12.48 21h.98L21 3z" fill="#b8003b"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h4 class="card-title">Getting there</h4>
+            <p class="card-body">Major gateways are Narita (NRT) for international and Haneda (HND) for proximity to the city center.</p>
+          </div>
+          <a href="#" class="card-link">
+            <span class="card-link-label">Arrival Guide</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 12L12 4M12 4H6M12 4V10" stroke="#b8003b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- IC Card -->
+        <div class="card">
+          <div class="icon-wrapper">
+            <svg width="22" height="18" viewBox="0 0 24 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="1" y="1" width="22" height="16" rx="3" stroke="#b8003b" stroke-width="1.8"/>
+              <rect x="1" y="5" width="22" height="3" fill="#b8003b"/>
+              <rect x="4" y="11" width="6" height="2" rx="1" fill="#b8003b"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h4 class="card-title">IC card needed</h4>
+            <p class="card-body">Pick up a Suica or Pasmo card immediately for seamless travel on all trains, buses, and at vending machines.</p>
+          </div>
+          <a href="#" class="card-link">
+            <span class="card-link-label">Transport Tips</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 12L12 4M12 4H6M12 4V10" stroke="#b8003b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- JR Pass -->
+        <div class="card">
+          <div class="icon-wrapper">
+            <svg width="18" height="22" viewBox="0 0 18 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="1" y="1" width="16" height="22" rx="3" stroke="#b8003b" stroke-width="1.8"/>
+              <circle cx="9" cy="8" r="3" stroke="#b8003b" stroke-width="1.6"/>
+              <path d="M5 16c0-2.21 1.79-4 4-4s4 1.79 4 4" stroke="#b8003b" stroke-width="1.6" stroke-linecap="round"/>
+              <rect x="5" y="19" width="8" height="1.5" rx="0.75" fill="#b8003b"/>
+            </svg>
+          </div>
+          <div class="card-content">
+            <h4 class="card-title">JR Pass useful?</h4>
+            <p class="card-body">Essential for long-distance travel to other cities, but most internal Tokyo lines are better served by IC cards.</p>
+          </div>
+          <a href="#" class="card-link">
+            <span class="card-link-label">Regional Travel</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 12L12 4M12 4H6M12 4V10" stroke="#b8003b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</body>
+</html>
